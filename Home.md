@@ -13,4 +13,4 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Time & Location
 
-Friday, 2pm, Seminar room (building 15.22, E1, 3009)
+Friday, 2-4pm, Seminar room (building 15.22, E1, 3009)
