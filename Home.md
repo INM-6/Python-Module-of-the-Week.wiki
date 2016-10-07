@@ -11,7 +11,7 @@ Since just hearing about these things will not consolidate them properly, please
 07.10.2016 - [Decorators](https://github.com/INM-6/Python-Module-of-the-Week/tree/master/session1_Decorators) (Julia)
 
 ***
-### Wishlist
+### Wishlist (alphabetical order)
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Cython](http://cython.org/)
 * [Generators](https://wiki.python.org/moin/Generators)
