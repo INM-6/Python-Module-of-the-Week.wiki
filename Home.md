@@ -34,8 +34,8 @@ Friday, 2-4pm, Seminar room (building 15.22, E1, 3009)
 
 ***
 ### Resources
-[Python 2 docs](https://docs.python.org/2/)
-[Python 3 docs](https://docs.python.org/3/)
-[PyMOTW 2](https://pymotw.com/2/)
-[PyMOTW 3](https://pymotw.com/3/)
-[Awesome Python](http://awesome-python.com/)
+* [Python 2 docs](https://docs.python.org/2/)
+* [Python 3 docs](https://docs.python.org/3/)
+* [PyMOTW 2](https://pymotw.com/2/)
+* [PyMOTW 3](https://pymotw.com/3/)
+* [Awesome Python](http://awesome-python.com/)
