@@ -8,6 +8,9 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 06.10.2017, 13.10.2017, 27.10.2017  - [Git](https://git-scm.com/) (Julia)
+* 30.06.2017 - [Conda Environments](https://conda.io/docs/user-guide/tasks/manage-environments.html) (Michael D)
+* 21.06.2017 - [Reveal JS](https://revealjs.com/) (Jakob)
 * 12.05.2017 - [Snakemake](http://snakemake.readthedocs.io/en/latest/index.html) (Robin & Dennis)
 * 20.01.2017 - [Regular expressions](https://en.wikipedia.org/wiki/Regular_expression) 101 (Dennis)
 * 18.11.2016 - [docopt](http://docopt.org/), [doctest](https://docs.python.org/2/library/doctest.html) (Dennis)
