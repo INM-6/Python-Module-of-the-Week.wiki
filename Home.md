@@ -19,6 +19,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Cython](http://cython.org/)
 * [Generators](https://wiki.python.org/moin/Generators)
+* [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
