@@ -8,6 +8,8 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+
+* 06.10.2017, 15.12.2017 - [Pandas](http://pandas.pydata.org/) (Robin)
 * 06.10.2017, 13.10.2017, 27.10.2017  - [Git](https://git-scm.com/) (Julia)
 * 30.06.2017 - [Conda Environments](https://conda.io/docs/user-guide/tasks/manage-environments.html) (Michael D)
 * 21.06.2017 - [Reveal JS](https://revealjs.com/) (Jakob)
