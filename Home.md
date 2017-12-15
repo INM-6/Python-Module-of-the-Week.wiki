@@ -34,8 +34,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [Slurm](http://slurm.schedmd.com/)
 * Testing ([pytest](http://docs.pytest.org/en/latest/), ...)
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
-* [Number representation and variable handling]
-
+* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
 ***
 ### Time & Location
 
