@@ -31,6 +31,7 @@ Since just hearing about these things will not consolidate them properly, please
 * Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...)
 * [Python profiling](https://docs.python.org/3/library/profile.html)
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
+* [Seaborn](https://seaborn.pydata.org/) (Robin P.?)
 * [Slurm](http://slurm.schedmd.com/)
 * Testing ([pytest](http://docs.pytest.org/en/latest/), ...)
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
