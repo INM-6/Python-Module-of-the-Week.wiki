@@ -8,8 +8,9 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 18.11.2019 - Visualization (Shash & Michael Di.)
 * 11.01.2019 - Transfer learning by example (Robin P.)
-* 16.11.2018 - []() (Robin P.)
+* 16.11.2018 - [hyperopt](https://github.com/hyperopt/hyperopt) (Robin P.)
 * 09.11.2018 - [Tensorflow](https://www.tensorflow.org/) (Alex v.M.)
 * 02.11.2018 - [PyTorch](https://pytorch.org/) (Younes)
 * 02.03.2018 - [Jupyter Notebooks](https://jupyter.org/) (Mitch v.P.)
@@ -35,13 +36,11 @@ Since just hearing about these things will not consolidate them properly, please
 * Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...)
 * [Python profiling](https://docs.python.org/3/library/profile.html)
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
-* [Seaborn](https://seaborn.pydata.org/) (Robin P.?)
 * [Slurm](http://slurm.schedmd.com/)
 * Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls]()) -> Julia, Bjoern
-* [Pytorch](https://pytorch.org/) & [Tensorflow](https://www.tensorflow.org/) & co (suggested presenter: Alex, requested by Dennis)
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
-* Docker & singularity
+* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Julia](http://julialang.org/) -> Julia
 ***
 ### Time & Location
