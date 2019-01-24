@@ -8,7 +8,11 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
-
+* 11.01.2019 - Transfer learning by example (Robin P.)
+* 16.11.2018 - []() (Robin P.)
+* 09.11.2018 - [Tensorflow](https://www.tensorflow.org/) (Alex v.M.)
+* 02.11.2018 - [PyTorch](https://pytorch.org/) (Younes)
+* 02.03.2018 - [Jupyter Notebooks](https://jupyter.org/) (Mitch v.P.)
 * 15.12.2017 - [Pandas](http://pandas.pydata.org/) (Robin)
 * 06.10.2017, 13.10.2017, 27.10.2017  - [Git](https://git-scm.com/) (Julia)
 * 30.06.2017 - [Conda Environments](https://conda.io/docs/user-guide/tasks/manage-environments.html) (Michael D)
@@ -38,6 +42,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
 * Docker & singularity
+* [Julia](http://julialang.org/) -> Julia
 ***
 ### Time & Location
 
