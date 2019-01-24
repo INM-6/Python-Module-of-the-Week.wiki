@@ -20,7 +20,7 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting
+* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Cython](http://cython.org/)
 * [Generators](https://wiki.python.org/moin/Generators)
@@ -33,10 +33,11 @@ Since just hearing about these things will not consolidate them properly, please
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
 * [Seaborn](https://seaborn.pydata.org/) (Robin P.?)
 * [Slurm](http://slurm.schedmd.com/)
-* Testing ([pytest](http://docs.pytest.org/en/latest/), ...)
+* Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls]()) -> Julia, Bjoern
 * [Pytorch](https://pytorch.org/) & [Tensorflow](https://www.tensorflow.org/) & co (suggested presenter: Alex, requested by Dennis)
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
+* Docker & singularity
 ***
 ### Time & Location
 
