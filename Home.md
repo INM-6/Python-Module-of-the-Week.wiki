@@ -8,7 +8,9 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
-* 18.11.2019 - Visualization (Shash & Michael Di.)
+* 01.02.2019 - [snakemake](https://snakemake.readthedocs.io/en/stable/) once again (Robin P.)
+* 25.01.2019 - Python3 fireside chat (almost everybody)
+* 18.01.2019 - Visualization (Shash & Michael Di.)
 * 11.01.2019 - Transfer learning by example (Robin P.)
 * 16.11.2018 - [hyperopt](https://github.com/hyperopt/hyperopt) (Robin P.)
 * 09.11.2018 - [Tensorflow](https://www.tensorflow.org/) (Alex v.M.)
@@ -25,7 +27,6 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* [Snakemake](https://snakemake.readthedocs.io/en/stable/) again
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Cython](http://cython.org/)
