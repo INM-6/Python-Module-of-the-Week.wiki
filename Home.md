@@ -25,6 +25,7 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
+* [Snakemake](https://snakemake.readthedocs.io/en/stable/) again
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Cython](http://cython.org/)
