@@ -44,6 +44,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Julia](http://julialang.org/) -> Julia
+* Time management / organization
 ***
 ### Time & Location
 
