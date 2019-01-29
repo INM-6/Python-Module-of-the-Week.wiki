@@ -27,6 +27,7 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
+* Backup @ INM-6
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
 * Backup mechanisms - How do we do this currently and what are Justins visions for this? (Justin)
