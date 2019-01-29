@@ -29,6 +29,7 @@ Since just hearing about these things will not consolidate them properly, please
 ### Wishlist (alphabetical order)
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
+* Backup mechanisms - How do we do this currently and what are Justins visions for this? (Justin)
 * [Cython](http://cython.org/)
 * [Generators](https://wiki.python.org/moin/Generators)
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
