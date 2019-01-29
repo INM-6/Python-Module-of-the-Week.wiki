@@ -31,8 +31,10 @@ Since just hearing about these things will not consolidate them properly, please
 * [bcolz](https://github.com/Blosc/bcolz)
 * Backup mechanisms - How do we do this currently and what are Justins visions for this? (Justin)
 * [Cython](http://cython.org/)
+* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
+* [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
@@ -42,10 +44,8 @@ Since just hearing about these things will not consolidate them properly, please
 * [Slurm](http://slurm.schedmd.com/)
 * Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> Julia, Bjoern
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
-* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
-* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
-* [Julia](http://julialang.org/) -> Julia
 * Time management / organization
+* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
 ***
 ### Time & Location
 
