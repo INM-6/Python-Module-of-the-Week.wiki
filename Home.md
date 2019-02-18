@@ -8,6 +8,8 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 01.03.2019 - BackUp @ INM-6 (Justin)
+* 22.02.2019 - ?
 * 01.02.2019 - [snakemake](https://snakemake.readthedocs.io/en/stable/) once again (Robin P.)
 * 25.01.2019 - Python3 fireside chat (almost everybody)
 * 18.01.2019 - Visualization (Shash & Michael Di.)
