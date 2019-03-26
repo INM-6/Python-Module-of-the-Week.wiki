@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 05.04.2019 - Cluster Module of the Week (Jari)
 * 01.03.2019 - BackUp @ INM-6 (Justin)
 * 22.02.2019 - ?
 * 01.02.2019 - [snakemake](https://snakemake.readthedocs.io/en/stable/) once again (Robin P.)
@@ -29,11 +30,9 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* Backup @ INM-6
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
-* Backup mechanisms - How do we do this currently and what are Justins visions for this? (Justin)
-* [Cython](http://cython.org/)
+* [Cython](http://cython.org/) & [Numba](http://numba.pydata.org/)
 * [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) (Bjoern)
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
@@ -41,11 +40,10 @@ Since just hearing about these things will not consolidate them properly, please
 * [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
-* [Numba](http://numba.pydata.org/)
 * Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...)
 * [Python profiling](https://docs.python.org/3/library/profile.html)
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
-* [Slurm](http://slurm.schedmd.com/)
+* [Slurm](http://slurm.schedmd.com/) -> Jari
 * Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> Julia, Bjoern
 * [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * Time management / organization
