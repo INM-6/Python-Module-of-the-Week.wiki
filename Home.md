@@ -8,7 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
-* 03.05.2019 - [NEST](https://nest-simulator.readthedocs.io/en/latest/) (AvM)
+* 03.05.2019 - [NEST](https://nest-simulator.readthedocs.io/en/latest/) (Alex v.M.)
 * 26.04.2019 - [SSH](https://en.wikipedia.org/wiki/Secure_Shell) Module of the Week (Dennis)
 * 05.04.2019 - Cluster Module of the Week (Jari)
 * 01.03.2019 - BackUp @ INM-6 (Justin)
