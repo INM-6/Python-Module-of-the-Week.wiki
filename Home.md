@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 17.05.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Michael D.)
 * 03.05.2019 - [NEST](https://nest-simulator.readthedocs.io/en/latest/) (Alex v.M.)
 * 26.04.2019 - [SSH](https://en.wikipedia.org/wiki/Secure_Shell) Module of the Week (Dennis)
 * 05.04.2019 - Cluster Module of the Week (Jari)
@@ -41,7 +42,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
 * [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
-* [NEST](https://nest-simulator.readthedocs.io/en/latest/) and [Elephant](https://elephant.readthedocs.io/en/latest/)
 * [NIX](https://github.com/G-Node/nix)
 * Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...)
 * [Python profiling](https://docs.python.org/3/library/profile.html)
