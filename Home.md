@@ -8,7 +8,8 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
-* 17.05.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Michael D.)
+* ??.??.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Michael D.)
+* 17.05.2019 - [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * 03.05.2019 - [NEST](https://nest-simulator.readthedocs.io/en/latest/) (Alex v.M.)
 * 26.04.2019 - [SSH](https://en.wikipedia.org/wiki/Secure_Shell) Module of the Week (Dennis)
 * 05.04.2019 - Cluster Module of the Week (Jari)
@@ -47,7 +48,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Python profiling](https://docs.python.org/3/library/profile.html)
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
 * Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> Julia, Bjoern
-* [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * Time management / organization
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
 ***
