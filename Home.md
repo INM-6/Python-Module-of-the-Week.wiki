@@ -36,11 +36,14 @@ Since just hearing about these things will not consolidate them properly, please
 ### Wishlist (alphabetical order)
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
+* Color perception and visualization of data with Python
 * [Cython](http://cython.org/) & [Numba](http://numba.pydata.org/)
 * [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) (Bjoern)
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
+* I got 99 problems but too much time ain t one
+* Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
@@ -48,7 +51,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Python profiling](https://docs.python.org/3/library/profile.html)
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
 * Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> Julia, Bjoern
-* Time management / organization
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
 ***
 ### Time & Location
