@@ -8,7 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
-* ??.??.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Michael D.)
+* 28.06.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Michael D.)
 * 17.05.2019 - [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * 03.05.2019 - [NEST](https://nest-simulator.readthedocs.io/en/latest/) (Alex v.M.)
 * 26.04.2019 - [SSH](https://en.wikipedia.org/wiki/Secure_Shell) Module of the Week (Dennis)
