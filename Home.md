@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 23.08.2019 - [GitHub Pull Requests](https://help.github.com/en/articles/about-pull-requests)
 * 28.06.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Julia)
 * 17.05.2019 - [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
 * 03.05.2019 - [NEST](https://nest-simulator.readthedocs.io/en/latest/) (Alex v.M.)
