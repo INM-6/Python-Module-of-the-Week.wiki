@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 06.09.2019 - I got 99 problems but too much time ain't one
 * 23.08.2019 - [GitHub Pull Requests](https://help.github.com/en/articles/about-pull-requests) (Danylo & Alex vM)
 * 28.06.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Julia)
 * 17.05.2019 - [Text editors](https://en.wikipedia.org/wiki/Comparison_of_text_editors) and [IDEs](https://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Python)
@@ -43,7 +44,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
-* I got 99 problems but too much time ain t one
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
