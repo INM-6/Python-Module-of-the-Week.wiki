@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 18.10.2019 - [Cython](http://cython.org/) (Mick)
 * 06.09.2019 - I got 99 problems but too much time ain't one
 * 23.08.2019 - [GitHub Pull Requests](https://help.github.com/en/articles/about-pull-requests) (Danylo & Alex vM)
 * 28.06.2019 - [Elephant](https://elephant.readthedocs.io/en/latest/) (Julia)
@@ -39,7 +40,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
 * [bcolz](https://github.com/Blosc/bcolz)
 * Color perception and visualization of data with Python
-* [Cython](http://cython.org/) & [Numba](http://numba.pydata.org/)
 * [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) (Bjoern)
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
@@ -48,6 +48,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
+* [Numba](http://numba.pydata.org/)
 * Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...)
 * [Python profiling](https://docs.python.org/3/library/profile.html)
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
