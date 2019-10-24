@@ -41,6 +41,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [bcolz](https://github.com/Blosc/bcolz)
 * Color perception and visualization of data with Python
 * [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) (Bjoern)
+* [Distutils](https://docs.python.org/3.7/distutils/examples.html)
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
