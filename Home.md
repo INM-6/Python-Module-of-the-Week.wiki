@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 15.11.2019 - [Distutils](https://docs.python.org/3.7/distutils/examples.html) and [more](https://github.com/ASPP/2019-camerino-ODD) (Alex vM & Aitor)
 * 18.10.2019 - [Cython](http://cython.org/) (Mick)
 * 06.09.2019 - I got 99 problems but too much time ain't one
 * 23.08.2019 - [GitHub Pull Requests](https://help.github.com/en/articles/about-pull-requests) (Danylo & Alex vM)
@@ -41,7 +42,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [bcolz](https://github.com/Blosc/bcolz)
 * Color perception and visualization of data with Python
 * [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) (Bjoern)
-* [Distutils](https://docs.python.org/3.7/distutils/examples.html)
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Generators](https://wiki.python.org/moin/Generators)
 * [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
