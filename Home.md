@@ -38,23 +38,23 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> Dennis
+* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> IT talk
 * [bcolz](https://github.com/Blosc/bcolz)
 * Color perception and visualization of data with Python
-* [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) (Bjoern)
-* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
+* [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) -> IT talk
+* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/) -> IT talk
 * [Generators](https://wiki.python.org/moin/Generators)
-* [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
+* [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/) -> IT talk
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
-* Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...)
-* [Python profiling](https://docs.python.org/3/library/profile.html)
-* Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
-* Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> Julia, Bjoern
-* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
+* Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...) -> IT talk
+* [Python profiling](https://docs.python.org/3/library/profile.html) -> IT talk
+* Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...) -> IT talk
+* Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> IT talk
+* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.') -> IT talk
 ***
 ### Time & Location
 
