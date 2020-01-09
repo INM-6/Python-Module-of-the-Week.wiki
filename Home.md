@@ -53,6 +53,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
 * Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...) -> IT talk
+* [Pandas](https://pandas.pydata.org/) again
 * [Python profiling](https://docs.python.org/3/library/profile.html) -> IT talk
 * Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...) -> IT talk
 * Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> IT talk
