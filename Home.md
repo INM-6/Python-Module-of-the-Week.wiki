@@ -8,6 +8,8 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 24.01.2020 - Advanced Python (Mick)
+* 29.11.2019 - [networkx](https://networkx.github.io/) (Aitor)
 * 15.11.2019 - [Distutils](https://docs.python.org/3.7/distutils/examples.html) and [more](https://github.com/ASPP/2019-camerino-ODD) (Alex vM & Aitor)
 * 18.10.2019 - [Cython](http://cython.org/) (Mick)
 * 06.09.2019 - I got 99 problems but too much time ain't one
