@@ -40,24 +40,36 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting -> IT talk
+* [argparse](https://docs.python.org/3/library/argparse.html), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
 * Color perception and visualization of data with Python
-* [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern) -> IT talk
-* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/) -> IT talk
 * [Generators](https://wiki.python.org/moin/Generators)
-* [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/) -> IT talk
 * Improve-the-institute hackathon
-* [Julia](http://julialang.org/) -> Julia
+* [Julia](http://julialang.org/) -> Julia, external (via Mick)
+* [Manubot](https://manubot.org/) -> Simon
+* [Matplotlib](https://matplotlib.org/) and how to get publication-level figures (including sketches) without loosing your mind -> Alex R
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
-* Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), ...) -> IT talk
-* [Pandas](https://pandas.pydata.org/) again
-* [Python profiling](https://docs.python.org/3/library/profile.html) -> IT talk
-* Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...) -> IT talk
-* Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html)) -> IT talk
-* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.') -> IT talk
+* Advanced [numpy](https://numpy.org/) -> Alex vM
+* [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/) -> Alex vM
+* [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
+* Python best practice -> Danylo
+* [snakemake](https://snakemake.readthedocs.io/en/stable/) again
+* [sphinx](https://www.sphinx-doc.org/en/master/) and [numpydoc](https://numpydoc.readthedocs.io/en/latest/) -> Danylo?
+* Testing extended -> Mick?
+
+### Moved to IT talk
+* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting
+* [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
+* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
+* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
+* [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
+* Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), [asyncio](https://docs.python.org/3/library/asyncio.html), ...)
+* Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
+* [Python profiling](https://docs.python.org/3/library/profile.html)
+* Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html))
+
 ***
 ### Time & Location
 
