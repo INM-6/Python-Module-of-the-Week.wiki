@@ -54,7 +54,7 @@ Since just hearing about these things will not consolidate them properly, please
 * Advanced [numpy](https://numpy.org/) -> Alex vM
 * [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/) -> Alex vM
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
-* Python best practice -> Danylo
+* Python bad practices -> Danylo
 * [snakemake](https://snakemake.readthedocs.io/en/stable/) again
 * [sphinx](https://www.sphinx-doc.org/en/master/) and [numpydoc](https://numpydoc.readthedocs.io/en/latest/) -> Danylo?
 * Testing extended -> Mick?
