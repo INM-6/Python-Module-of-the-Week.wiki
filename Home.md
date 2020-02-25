@@ -42,7 +42,7 @@ Since just hearing about these things will not consolidate them properly, please
 ### Wishlist (alphabetical order)
 * [argparse](https://docs.python.org/3/library/argparse.html), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
-* Color perception and visualization of data with Python
+* Color perception and visualization of data with Python -> Robin
 * [Generators](https://wiki.python.org/moin/Generators)
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
