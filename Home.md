@@ -51,8 +51,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
-* Advanced [numpy](https://numpy.org/) -> Alex vM
-* [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/) -> Alex vM
+* Advanced [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/)
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
 * Python bad practices -> Danylo
 * [snakemake](https://snakemake.readthedocs.io/en/stable/) again
