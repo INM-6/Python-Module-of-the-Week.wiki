@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 20.03.2020 - Advanced Numpy & Pandas (Alex vM)
 * 24.01.2020 - Advanced Python (Mick)
 * 29.11.2019 - [networkx](https://networkx.github.io/) (Aitor)
 * 15.11.2019 - [Distutils](https://docs.python.org/3.7/distutils/examples.html) and [more](https://github.com/ASPP/2019-camerino-ODD) (Alex vM & Aitor)
@@ -42,7 +43,6 @@ Since just hearing about these things will not consolidate them properly, please
 ### Wishlist (alphabetical order)
 * [argparse](https://docs.python.org/3/library/argparse.html), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
-* Color perception and visualization of data with Python -> Robin
 * [Generators](https://wiki.python.org/moin/Generators)
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
@@ -61,6 +61,7 @@ Since just hearing about these things will not consolidate them properly, please
 
 ### Moved to IT talk
 * [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting
+* Color perception and visualization of data with Python -> Robin
 * [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
 * [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
 * [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
