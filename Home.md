@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 17.04.2020 - [Matplotlib](https://matplotlib.org/) and how to get publication-level figures (including sketches) without loosing your mind (Alex R)
 * 20.03.2020 - Advanced Numpy & Pandas (Alex vM)
 * 24.01.2020 - Advanced Python (Mick)
 * 29.11.2019 - [networkx](https://networkx.github.io/) (Aitor)
@@ -47,7 +48,6 @@ Since just hearing about these things will not consolidate them properly, please
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
 * [Manubot](https://manubot.org/) -> Simon
-* [Matplotlib](https://matplotlib.org/) and how to get publication-level figures (including sketches) without loosing your mind -> Alex R
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
