@@ -49,7 +49,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Generators](https://wiki.python.org/moin/Generators)
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
-* [Manubot](https://manubot.org/) -> Simon
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
