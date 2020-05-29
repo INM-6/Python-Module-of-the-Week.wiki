@@ -8,6 +8,8 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 29.05.2020 - [pydantic](https://pydantic-docs.helpmanual.io/) (Alex R)
+* 15.05.2020 - [Manubot](https://manubot.org/) (Simon)
 * 17.04.2020 - [Matplotlib](https://matplotlib.org/) and how to get publication-level figures (including sketches) without loosing your mind (Alex R)
 * 20.03.2020 - Advanced Numpy & Pandas (Alex vM)
 * 24.01.2020 - Advanced Python (Mick)
