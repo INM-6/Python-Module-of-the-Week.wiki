@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 23.07.2020 - Python Bad Practices (Danylo)
 * 29.05.2020 - [pydantic](https://pydantic-docs.helpmanual.io/) (Alex R)
 * 15.05.2020 - [Manubot](https://manubot.org/) (Simon)
 * 17.04.2020 - [Matplotlib](https://matplotlib.org/) and how to get publication-level figures (including sketches) without loosing your mind (Alex R)
@@ -55,7 +56,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 * Advanced [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/)
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
-* Python bad practices -> Danylo
 * [snakemake](https://snakemake.readthedocs.io/en/stable/) again
 * [sphinx](https://www.sphinx-doc.org/en/master/) and [numpydoc](https://numpydoc.readthedocs.io/en/latest/) -> Danylo?
 * Testing extended -> Mick?
