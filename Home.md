@@ -49,6 +49,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Generators](https://wiki.python.org/moin/Generators)
 * Improve-the-institute hackathon
+* [Jekyll](https://github.com/jekyll/jekyll) & [GitHub Pages](https://pages.github.com/) -> Alex vM & Robin G
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
