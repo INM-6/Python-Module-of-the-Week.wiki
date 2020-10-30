@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 30.10.2020 - [Jekyll](https://github.com/jekyll/jekyll) & [GitHub Pages](https://pages.github.com/) (Alex vM & Robin G)
 * 23.07.2020 - Python Bad Practices (Danylo)
 * 29.05.2020 - [pydantic](https://pydantic-docs.helpmanual.io/) (Alex R)
 * 15.05.2020 - [Manubot](https://manubot.org/) (Simon)
@@ -45,11 +46,11 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
+* [revealjs](https://revealjs.com/) refresher
 * [argparse](https://docs.python.org/3/library/argparse.html), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Generators](https://wiki.python.org/moin/Generators)
 * Improve-the-institute hackathon
-* [Jekyll](https://github.com/jekyll/jekyll) & [GitHub Pages](https://pages.github.com/) -> Alex vM & Robin G
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
