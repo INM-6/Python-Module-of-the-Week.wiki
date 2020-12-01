@@ -8,6 +8,7 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 27.11.2020 - from [sphinx](https://www.sphinx-doc.org/en/master/) to [readthedocs](https://readthedocs.org/) (Danylo)
 * 30.10.2020 - [Jekyll](https://github.com/jekyll/jekyll) & [GitHub Pages](https://pages.github.com/) (Alex vM & Robin G)
 * 23.07.2020 - Python Bad Practices (Danylo)
 * 29.05.2020 - [pydantic](https://pydantic-docs.helpmanual.io/) (Alex R)
@@ -46,7 +47,6 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* [revealjs](https://revealjs.com/) refresher
 * [argparse](https://docs.python.org/3/library/argparse.html), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
 * [Generators](https://wiki.python.org/moin/Generators)
@@ -58,8 +58,8 @@ Since just hearing about these things will not consolidate them properly, please
 * [Pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 * Advanced [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/)
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
+* [revealjs](https://revealjs.com/) refresher
 * [snakemake](https://snakemake.readthedocs.io/en/stable/) again
-* [sphinx](https://www.sphinx-doc.org/en/master/) and [numpydoc](https://numpydoc.readthedocs.io/en/latest/) -> Danylo?
 * Testing extended -> Mick?
 
 ### Moved to IT talk
