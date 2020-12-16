@@ -46,20 +46,32 @@ Since just hearing about these things will not consolidate them properly, please
 * 07.10.2016 - [Decorators](https://github.com/INM-6/Python-Module-of-the-Week/tree/master/session1_Decorators) (Julia)
 
 ***
+### To be repeated
+* [Generators](https://wiki.python.org/moin/Generators)
+* [revealjs](https://revealjs.com/)
+* threading, MPI4Py, etc. (Anno?)
+* [snakemake](https://snakemake.readthedocs.io/en/stable/)
+* Regex
+
+***
 ### Wishlist (alphabetical order)
 * [argparse](https://docs.python.org/3/library/argparse.html), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
-* [Generators](https://wiki.python.org/moin/Generators)
+* Classes
+* changes in numpy (AvM & Alexandre)
+* advanced git (Alex K.)
 * Improve-the-institute hackathon
 * [Julia](http://julialang.org/) -> Julia, external (via Mick)
+* Jupyter -> reports, R markdown (Alexandre)
 * [Metaclasses](https://en.wikipedia.org/wiki/Metaclass)
 * [NIX](https://github.com/G-Node/nix)
 * [Numba](http://numba.pydata.org/)
 * [Pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 * Advanced [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/)
+* pyMC3 (Alexandre)
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
-* [revealjs](https://revealjs.com/) refresher
-* [snakemake](https://snakemake.readthedocs.io/en/stable/) again
+* statsmodels
+* Sochastic Diffential Equations, SDEint (AvM)
 * Testing extended -> Mick?
 
 ### Moved to IT talk
