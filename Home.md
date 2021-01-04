@@ -51,7 +51,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [revealjs](https://revealjs.com/)
 * threading, MPI4Py, etc. (Anno?)
 * [snakemake](https://snakemake.readthedocs.io/en/stable/)
-* Regex
+* [Regex](https://docs.python.org/3/library/re.html)
 * [Pandas](http://pandas.pydata.org/) 
 
 
