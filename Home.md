@@ -52,6 +52,8 @@ Since just hearing about these things will not consolidate them properly, please
 * threading, MPI4Py, etc. (Anno?)
 * [snakemake](https://snakemake.readthedocs.io/en/stable/)
 * Regex
+* [Pandas](http://pandas.pydata.org/) 
+
 
 ***
 ### Wishlist (alphabetical order)
