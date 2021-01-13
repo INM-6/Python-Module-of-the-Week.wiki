@@ -46,13 +46,14 @@ Since just hearing about these things will not consolidate them properly, please
 * 07.10.2016 - [Decorators](https://github.com/INM-6/Python-Module-of-the-Week/tree/master/session1_Decorators) (Julia)
 
 ***
-### To be repeated
+### To be repeated (alphabetical order)
+* everybodys favourite code snippets
 * [Generators](https://wiki.python.org/moin/Generators)
-* [revealjs](https://revealjs.com/)
-* threading, MPI4Py, etc. (Anno?)
-* [snakemake](https://snakemake.readthedocs.io/en/stable/)
+* [Pandas](http://pandas.pydata.org/)
 * [Regex](https://docs.python.org/3/library/re.html)
-* [Pandas](http://pandas.pydata.org/) 
+* [revealjs](https://revealjs.com/)
+* [snakemake](https://snakemake.readthedocs.io/en/stable/)
+* threading, MPI4Py, etc. (Anno?)
 
 
 ***
