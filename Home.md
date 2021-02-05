@@ -8,6 +8,8 @@ Since just hearing about these things will not consolidate them properly, please
 ***
 ### Schedule
 
+* 05.02.2021 - Explain Python with Cython (Danylo)
+* 22.01.2021 - Generators (Mick)
 * 27.11.2020 - from [sphinx](https://www.sphinx-doc.org/en/master/) to [readthedocs](https://readthedocs.org/) (Danylo)
 * 30.10.2020 - [Jekyll](https://github.com/jekyll/jekyll) & [GitHub Pages](https://pages.github.com/) (Alex vM & Robin G)
 * 23.07.2020 - Python Bad Practices (Danylo)
