@@ -7,7 +7,9 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Schedule
-
+* 19.03.2021 - MPI4py (Anno)
+* 05.03.2021 - Snakemake (Alex K.)
+* 19.02.2021 - Cluster Module of the Week (Mick)
 * 05.02.2021 - Explain Python with Cython (Danylo)
 * 22.01.2021 - Generators (Mick)
 * 27.11.2020 - from [sphinx](https://www.sphinx-doc.org/en/master/) to [readthedocs](https://readthedocs.org/) (Danylo)
