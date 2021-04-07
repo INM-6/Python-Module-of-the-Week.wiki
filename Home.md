@@ -75,6 +75,7 @@ Since just hearing about these things will not consolidate them properly, please
 * [Numba](http://numba.pydata.org/)
 * [Pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 * Advanced [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/)
+* [pandarallel](https://github.com/nalepae/pandarallel)
 * pyMC3 (Alexandre)
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
 * statsmodels
