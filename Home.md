@@ -88,18 +88,6 @@ Since just hearing about these things will not consolidate them properly, please
 * Sochastic Diffential Equations, SDEint (AvM)
 * Testing extended -> Mick?
 
-### Moved to IT talk
-* [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) scripting
-* Color perception and visualization of data with Python -> Robin
-* [Design patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
-* [Docker](https://www.docker.com/) & [Singularity](https://www.sylabs.io/)
-* [Floating point arithmetic](https://en.wikiversity.org/wiki/Python_Concepts/Numbers#Some_technical_information_about_'floats.')
-* [Git-Annex](https://git-annex.branchable.com/) in combination with [GIN](https://web.gin.g-node.org/)
-* Parallel Python ([mpi4py](https://mpi4py.readthedocs.io/en/stable/), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), [asyncio](https://docs.python.org/3/library/asyncio.html), ...)
-* Python environment management ([virtualenv](https://pypi.python.org/pypi/virtualenv), [Anaconda](https://www.continuum.io/downloads), ...)
-* [Python profiling](https://docs.python.org/3/library/profile.html)
-* Testing & CI ([pytest](http://docs.pytest.org/en/latest/), [TravisCI](https://travis-ci.org/), [CircleCI](https://circleci.com/), [coveralls](https://pypi.org/project/coveralls/), [doctest](https://docs.python.org/2/library/doctest.html))
-
 ***
 ### Time & Location
 
