@@ -68,7 +68,6 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Wishlist (alphabetical order)
-* [argparse](https://docs.python.org/3/library/argparse.html), [fire](https://google.github.io/python-fire/guide/), [docopt](https://github.com/docopt/docopt), [click](https://github.com/pallets/click/) -> Mick vs. Dennis vs. Alex R
 * [bcolz](https://github.com/Blosc/bcolz)
 * Classes
 * changes in numpy (AvM & Alexandre)
@@ -82,7 +81,6 @@ Since just hearing about these things will not consolidate them properly, please
 * [Pair programming](https://en.wikipedia.org/wiki/Pair_programming)
 * Advanced [Pandas](https://pandas.pydata.org/) & [xarray](http://xarray.pydata.org/en/stable/)
 * [pandarallel](https://github.com/nalepae/pandarallel)
-* pyMC3 (Alexandre)
 * [pdb](https://docs.python.org/3/library/pdb.html) (and multithreading) -> Alex R
 * statsmodels
 * Sochastic Diffential Equations, SDEint (AvM)
