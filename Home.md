@@ -7,6 +7,12 @@ Since just hearing about these things will not consolidate them properly, please
 
 ***
 ### Schedule
+* 21.01.2022 - Colour (Robin G.)
+* 19.11.2021 - Scientific Visualization (Mick)
+* 08.10.2021 - Command Line Interfaces (Mick)
+* 23.07.2021 - Plotting Discussion
+* 09.07.2021 - IceCream (Alex K)
+* 30.04.2021 - Note Taking Discussion
 * 19.03.2021 - MPI4py (Anno)
 * 05.03.2021 - Snakemake (Alex K.)
 * 19.02.2021 - Cluster Module of the Week (Mick)
