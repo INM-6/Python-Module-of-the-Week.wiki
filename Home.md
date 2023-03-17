@@ -67,7 +67,37 @@ Since just hearing about these things will not consolidate them properly, please
 
 
 ***
-### Wishlist (alphabetical order)
+### Wishlist (Update 2023)
+
+- [codecarbon] (track CO2 emissions from computing)
+  - speaker: Jinyang Yu (INM-7, Abigail's master student)
+- [poetry] (packaging and dependency management)
+  - speaker: Fiona from Heather's office in Aachen
+- [latexify]
+  - speaker: Mick
+- [modern matplotlib]
+  - speaker: Aitor
+- [modern python]
+  - speaker: Mick + Aitor
+
+### Topics to Revisit (Update 2023)
+
+- type-hinting
+- xarray
+- git
+- snakemake
+- cluster
+- debugging
+  - Anno
+- profiling (time and memory)
+- multiprocessing
+- unittests
+- advanced testing
+- visual pleaseantness
+  - speaker: Jasper
+
+***
+### Wishlist (previous version)
 * [bcolz](https://github.com/Blosc/bcolz)
 * Classes
 * changes in numpy (AvM & Alexandre)
